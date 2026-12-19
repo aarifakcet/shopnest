@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "path": "/", "title": "ShopNest Products" },
+    { "path": "/product/:id", "title": "Product Details" },
+    { "path": "/cart", "title": "Shopping Cart" }
+  ]
+}
